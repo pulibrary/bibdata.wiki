@@ -28,7 +28,8 @@
    Show the request button ( Non Aeon Requestable)	
 * Always Requestable
 
-   Items that never leave their location, so they can always be found by visiting the front desk even if they are checked out	
+   Items that never leave their location, so they can always be found by visiting the front desk even if they are checked out.
+   Always Requestable: true should be Circulation:false.	
 * Circulates	
 
    If false the label is "On Site Access"
