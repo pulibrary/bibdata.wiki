@@ -137,6 +137,8 @@ API `/holdings/{holding_id}/items` provides very good info
 * the holding data now indicates that it is in a temporary library (online) and location (ETAS)
 * the item data points to the permanent location (firestone)
 
+Notice that at this point the "holding_data" has the temporary info but that was not the case when we called the /holdings/{holding_id endpoint.
+
 ```
 https://api-na.hosted.exlibrisgroup.com/almaws/v1/bibs/9929723813506421/holdings/22159277990006421/items?limit=10&offset=0&order_by=none&direction=desc&view=brief&apikey=YOUR-KEY
 
