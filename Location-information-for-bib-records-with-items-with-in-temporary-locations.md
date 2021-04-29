@@ -1,4 +1,4 @@
-The examples below are based on the information that Christina pposted on basecamp](https://3.basecamp.com/3765443/buckets/20717908/messages/3704833560#__recording_3705314965).
+The examples below are based on the information that Christina [posted on basecamp](https://3.basecamp.com/3765443/buckets/20717908/messages/3704833560#__recording_3705314965).
 
 ## Case 1: only one item and it's in a temp location
 * mms id: 9929723813506421
