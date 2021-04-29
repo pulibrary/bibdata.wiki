@@ -360,10 +360,10 @@ https://api-na.hosted.exlibrisgroup.com/almaws/v1/bibs/9930823573506421/holdings
 
 
 API `/holdings/ALL/items` provides very good info
-* Five of the holdings point to temporary location (online/ETAS) and one of them points to permanent location (ReCAP/PA)
+* Five of the items point to temporary location (online/ETAS) and one of them points to permanent location (ReCAP/PA)
 * the item data points to the permanent location (ReCAP/PA) in all of these instances.
 
-Notice that at this point the "holding_data" has the temporary info but that was not the case when we called the `/holdings/{holding_id` endpoint.
+Notice that at this point the "holding_data" for each item has the temporary info but that was not the case when we called the `/holdings/{holding_id` endpoint.
 
 ```
 https://api-na.hosted.exlibrisgroup.com/almaws/v1/bibs/9930823573506421/holdings/ALL/items?limit=10&offset=0&order_by=none&direction=desc&view=brief&apikey=YOUR-KEY
