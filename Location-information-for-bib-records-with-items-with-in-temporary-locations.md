@@ -365,6 +365,8 @@ API `/holdings/ALL/items` provides very good info
 
 Notice that at this point the "holding_data" for each item has the temporary info but that was not the case when we called the `/holdings/{holding_id` endpoint.
 
+Calling the API with the individual holding_id (i.e. `bibs/9930823573506421/holdings/22100002150006421/items`) will also return all the items (with permanent and temporary locations) in this case since they all belong to the same holding_id
+
 ```
 https://api-na.hosted.exlibrisgroup.com/almaws/v1/bibs/9930823573506421/holdings/ALL/items?limit=10&offset=0&order_by=none&direction=desc&view=brief&apikey=YOUR-KEY
 
