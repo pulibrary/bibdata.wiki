@@ -22,7 +22,7 @@ If you're getting Solr errors, other applications are probably down.  Use the fo
 
 1. Check the [solr monitor on datadog](https://app.datadoghq.com/monitors/4362390)
 
-   If one of the hosts is showing red then you will need to not the server and [restart it](#restarting-solr-on-a-server)
+   If one of the hosts is showing red then you will need to note the server and [restart it](#restarting-solr-on-a-server)
 
 
 1. Check the solr console
