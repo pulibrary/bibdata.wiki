@@ -1,5 +1,3 @@
-The Bibdata website is down @slack-infrastructure
-
 # Resolution
 
 1. Check
@@ -8,7 +6,7 @@ The Bibdata website is down @slack-infrastructure
    1. Solr Errors: See [Solr Debugging](#solr-debugging)
    2. Postgres Errors: See [Postgres Debugging](#postgres-debugging)
    3. No Errors: See [Web Infrastructure Debugging](#web-infrastructure-debugging)
-1. [Viewing the Load Balancer](#) can help to diagnose issues
+1. [Viewing the Load Balancer](#viewing-the-load-balancer) can help to diagnose issues
 
 ## Solr Debugging
 
