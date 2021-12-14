@@ -57,36 +57,33 @@ Ensure that other machines that use this postgres cluster are also broken.
 Those are: https://catalog.princeton.edu, https://abid.princeton.edu, and
 https://oawaiver.princeton.edu/
 
-If they aren't, then log on to the bibdata machines `bibdata-alma1` and
-`bibdata-alma2` and restart `nginx`, like so:
+1. If they aren't, then log on to the bibdata machines `bibdata-alma1` and `bibdata-alma2` and restart `nginx`, like so:
+   ```
+   ssh pulsys@bibdata-alma1
+   sudo service nginx restart
+   ```
 
-1. `ssh pulsys@bibdata-alma1`
-1. `sudo service nginx restart`
+   This would be a very unlikely scenario, and may need more in depth troubleshooting.
 
-This would be a very unlikely scenario, and may need more in depth
-troubleshooting.
+1. If other services ARE down and your errors say that it can't connect topostgres, then postgres may be down.
 
-If other services ARE down and your errors say that it can't connect to
-postgres, then postgres may be down.
-
-Check the logs to see if you're seeing anything like disk space errors:
+   Check the logs to see if you're seeing anything like disk space errors:
    ```
    ssh pulsys@lib-postgres-prod1
    sudo tail -n 5000 /var/log/postgresql/postgresql-13-main.log
    ```
 
-Assuming postgres has just somehow broken, SSH into `lib-postgres-prod1` and restart postgres.
+   Assuming postgres has just somehow broken, SSH into `lib-postgres-prod1` and restart postgres.
    ```
    ssh pulsys@lib-postgres-prod1
    sudo -u postgres /usr/lib/postgresql/13/bin/pg_ctl -D /var/lib/postgresql/13/main restart
    ```
 
-If this does not resolve it you may have to reboot the server. Be ready to
-contact Operations if it does not come back up in the next 15 minutes.
+   If this does not resolve it you may have to reboot the server. Be ready to contact Operations if it does not come back up in the next 15 minutes.
 
    `sudo /sbin/reboot`
 
-This scenario is also very unlikely.
+   This scenario is also very unlikely.
 
 ## Web Infrastructure Debugging
 
