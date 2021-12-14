@@ -118,6 +118,6 @@ To check the load balancer:
    ```
 If you see  `inet 128.112.203.146` in the list `eno1` list you are on the correct machine otherwise exit and ssh into `lib-adc1`
 
-go to [the dashboard](http://localhost:8080/dashboard.html){:target="_blank"} to view the state of the load balancer</a>
+go to [the dashboard](http://localhost:8080/dashboard.html) to view the state of the load balancer</a>
 
 
